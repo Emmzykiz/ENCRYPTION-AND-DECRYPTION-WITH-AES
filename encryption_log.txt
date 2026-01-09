@@ -1,0 +1,24 @@
+[2025-07-11 07:00:40] Encryption SUCCESS: C:/Users/User/3D Objects/SIG1.psd -> C:/Users/User/3D Objects/SIG1.psd.enc
+[2025-07-11 07:01:05] Decryption FAILED (Wrong password or tampering): C:/Users/User/3D Objects/SIG1.psd.enc
+[2025-07-11 16:10:32] Encryption SUCCESS: C:/Users/User/3D Objects/SIG1.psd -> C:/Users/User/3D Objects/SIG12.psd
+[2025-07-11 16:12:08] Encryption SUCCESS: C:/Users/User/3D Objects/SIG12.psd -> C:/Users/User/3D Objects/SIG12.psd.enc
+[2025-07-11 16:14:12] Encryption SUCCESS: C:/Users/User/3D Objects/SIG1.psd -> C:/Users/User/3D Objects/SIG1.psd.enc
+[2025-07-11 16:14:58] Encryption SUCCESS: C:/Users/User/3D Objects/SIG1.psd -> C:/Users/User/Desktop/SIG1.psd.enc
+[2025-07-17 05:00:08] Encryption SUCCESS: C:/Users/User/Documents/csc 432 lecture 1 summary.docx -> C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-17 05:09:56] Decryption FAILED (Wrong password or tampering): C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-17 05:10:06] Decryption FAILED (Wrong password or tampering): C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-17 05:10:12] Decryption FAILED (Wrong password or tampering): C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-17 05:10:29] Decryption SUCCESS: C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc -> C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.dec
+[2025-07-17 05:14:43] Encryption SUCCESS: C:/Users/User/Desktop/coatttt.pdf -> C:/Users/User/Desktop/coatttt.pdf.enc
+[2025-07-17 05:24:14] Encryption SUCCESS: C:/Users/User/Desktop/baby music/01-Asake-Olorun-(HiphopMood.com).mp3 -> C:/Users/User/Desktop/01-Asake-Olorun-(HiphopMood.com).mp3.enc
+[2025-07-24 10:08:10] Encryption SUCCESS: C:/Users/User/Documents/csc 432 lecture 1 summary.docx -> C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-24 10:09:46] Decryption FAILED (Wrong password or tampering): C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-24 10:10:05] Decryption SUCCESS: C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc -> C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.dec
+[2025-07-26 10:34:15] Encryption SUCCESS: C:/Users/User/Desktop/babys picture/20250421_061142.jpg -> C:/Users/User/Desktop/aaaaaaaaaaaaaaaa.enc
+[2025-07-28 08:06:50] Encryption CANCELLED: C:/Users/User/Desktop/alao ids/main.py
+[2025-07-28 08:46:19] ENCRYPT_FILE FAILED: Empty password for file C:/Users/User/Desktop/alao ids/main.py
+[2025-07-28 08:46:23] DECRYPT_FILE FAILED: Empty password for file C:/Users/User/Desktop/alao ids/main.py
+[2025-07-28 08:46:49] Encryption SUCCESS: C:/Users/User/Desktop/alao ids/main.py -> C:/Users/User/Desktop/alao ids/main.py.enc
+[2025-07-28 11:36:59] ENCRYPT_FILE FAILED: Empty password for file C:/Users/User/Documents/csc 432 lecture 1 summary.docx
+[2025-07-28 11:37:23] Encryption SUCCESS: C:/Users/User/Documents/csc 432 lecture 1 summary.docx -> C:/Users/User/Desktop/csc 432 lecture 1 summary1.docx
+[2025-07-28 11:38:29] Encryption SUCCESS: C:/Users/User/Desktop/chapter 3 july 23  early morning.docx -> C:/Users/User/Desktop/chapter 3 july 23  early morning.docx.enc

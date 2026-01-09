@@ -1,0 +1,5 @@
+[2025-07-11 07:01:05] ERROR: Decryption failed due to wrong password or tampering for file: C:/Users/User/3D Objects/SIG1.psd.enc
+[2025-07-17 05:09:56] ERROR: Decryption failed due to wrong password or tampering for file: C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-17 05:10:06] ERROR: Decryption failed due to wrong password or tampering for file: C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-17 05:10:12] ERROR: Decryption failed due to wrong password or tampering for file: C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
+[2025-07-24 10:09:46] ERROR: Decryption failed due to wrong password or tampering for file: C:/Users/User/Desktop/csc 432 lecture 1 summary.docx.enc
